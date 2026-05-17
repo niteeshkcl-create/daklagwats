@@ -1,0 +1,11 @@
+*.npy
+*.csv
+*.joblib
+*.pt
+*.pkl
+*.h5
+*.parquet
+backup/
+backup_code/
+__pycache__/
+*.pyc

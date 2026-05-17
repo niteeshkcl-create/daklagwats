@@ -1,0 +1,25 @@
+https://academic.oup.com/ehjdh/article/6/2/170/8038267
+
+
+CaMPNet (2024/2025): A recent architecture called the Cardiovascular Multimodal Prediction Network (CaMPNet) uses a transformer-based design to integrate 12-lead ECG waveforms with demographic data (Age/Sex) via cross-attention. It achieved an AUROC of ~0.85, similar to your baseline.
+https://pubmed.ncbi.nlm.nih.gov/41481916/
+
+ACMGF (2026): The Adaptive Cross-Modal Gated Framework was recently proposed to "down-weight" noisy modalities (like a messy ECG) using learned reliability weights. This is very similar to your "Gated" idea.
+https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11354373
+
+Stanford's 3KG (2021-2024): They pioneered using Contrastive Learning on ECGs to reduce the need for massive labeled datasets, proving that you can win with fewer samples (like your 3.2k) if your loss function is smart.
+https://proceedings.mlr.press/v158/gopal21a/gopal21a.pdf
+
+https://ieeexplore.ieee.org/document/10800450
+
+https://moody-challenge.physionet.org/2020/papers/107.pdf
+
+https://www.ahajournals.org/doi/10.1161/circ.152.suppl_3.4370718
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12411431/
+
+https://arxiv.org/abs/2502.17887
+
+https://www.sciencedirect.com/science/article/abs/pii/S1746809423009321
+
+https://www.nature.com/articles/s41746-025-02215-8
